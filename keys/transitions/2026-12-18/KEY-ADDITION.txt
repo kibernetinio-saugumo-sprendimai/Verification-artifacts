@@ -1,0 +1,7 @@
+SafeStack signing key addition — v1
+Scope: SafeStack artifact and manifest signing
+Previous signatures remain valid; old key is not revoked.
+Old fingerprint: SHA256:jpM7K4+8hyAJo9qg4ISDbljuENZzx2UqMHu73+S9q48
+New fingerprint: SHA256:/uFXQuWD7Nzz9+4o4XtMYRD0/xTF/XsPMXJuYq0noJQ
+Created UTC: 2026-12-18T12:59:46Z
+New public key: sk-ssh-ed25519@openssh.com AAAAGnNrLXNzaC1lZDI1NTE5QG9wZW5zc2guY29tAAAAIP0ymsT3B3xLMEqASpsoTz8vzE4WTOdibNC/7tOrhcpHAAAABHNzaDo= ssh:
