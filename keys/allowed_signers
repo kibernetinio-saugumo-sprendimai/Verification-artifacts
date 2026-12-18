@@ -2,3 +2,4 @@ safestack-owner ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIJB4IiC1ohSj5xayIXg2n7lEpneU
 safestack-release ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIE+JcDK+U7ZiSG+O43hSAJiznO9QUCsGUe+VeO71xI7Q SafeStack Pi 5 release signing 2026-11-28
 safestack-release ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIJN+gFeAh7racBiDrVtdGUNbvZbzavBIFSmIvbRxAJXY SafeStack Pi 5 release signing 2026-10-14
 safestack-release ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIP+qudm8jhVNAo+nymZQjHnWofc7dLTQbaAM0lKbF0yY SafeStack Pi 5 release signing 2026
+safestack-owner sk-ssh-ed25519@openssh.com AAAAGnNrLXNzaC1lZDI1NTE5QG9wZW5zc2guY29tAAAAIP0ymsT3B3xLMEqASpsoTz8vzE4WTOdibNC/7tOrhcpHAAAABHNzaDo= SafeStack hardware signing
